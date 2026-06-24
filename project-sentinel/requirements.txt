@@ -1,0 +1,7 @@
+fastapi
+uvicorn>=0.30.0
+pydantic>=2.9
+pyyaml
+# kafka-python  # Commented out for mock setup
+# psycopg2-binary # Commented out for mock setup
+pytest

@@ -1,0 +1,10 @@
+api:
+  host: "0.0.0.0"
+  port: 8000
+kafka:
+  bootstrap_servers: "localhost:9092"
+  media_topic: "media_stream"
+  prompt_topic: "prompt_stream"
+  alerts_topic: "threat_alerts"
+database:
+  url: "postgresql://user:password@localhost:5432/sentinel"

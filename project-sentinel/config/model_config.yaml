@@ -1,0 +1,11 @@
+fusion:
+  biometric_weight: 0.6
+  cognitive_weight: 0.4
+  block_threshold: 0.75
+  alert_threshold: 0.50
+biometric:
+  vision_threshold: 0.6
+  audio_threshold: 0.6
+cognitive:
+  injection_threshold: 0.7
+  pii_sensitivity: "high"
